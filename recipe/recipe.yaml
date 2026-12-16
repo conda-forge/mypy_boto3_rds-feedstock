@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy_boto3_rds
-  version: "1.45.0"
+  version: "1.45.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 6c75e05baa939a56904f9160c268f4fab9a7ffb3b64ffd03710615a21e7d9726
+  sha256: 33fdc14d153ec48a42f5f3015e027d1026ea0b85437c092f2bfbf5e8f573ec34
 
 build:
   number: 0
